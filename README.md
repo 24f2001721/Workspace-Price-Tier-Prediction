@@ -37,7 +37,7 @@ The project covers an end-to-end machine learning workflow, including explorator
 - Scikit-learn
 - LightGBM
 - CatBoost
-- Jupyter Notebook
+
 
 ## Project Workflow
 
