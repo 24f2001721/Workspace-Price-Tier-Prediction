@@ -125,25 +125,12 @@ Macro F1-score was used as the primary evaluation metric because it assigns equa
 - Hyperparameter tuning and early stopping were applied to improve model generalisation.
 - The recorded CatBoost training log achieved a validation Macro F1-score of approximately 0.7119.
 
-## How to Run
-
-1. Clone or download this repository.
-2. Install the required Python libraries:
-
-   pip install numpy pandas matplotlib seaborn scikit-learn lightgbm catboost jupyter
-
-3. Download the required dataset.
-4. Open the Jupyter Notebook.
-5. Update the dataset paths if required.
-6. Execute all notebook cells sequentially.
 
 ## Future Improvements
 
 - Advanced feature selection
 - Additional hyperparameter optimisation
-- Model ensembling and stacking
-- Explainable AI using SHAP
-- Deployment as a web-based prediction application
+
 
 ## Conclusion
 
